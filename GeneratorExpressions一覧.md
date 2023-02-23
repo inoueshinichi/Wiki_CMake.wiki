@@ -7,7 +7,7 @@
 + 
 
 
-## プラットフォーム (主要)
+## プラットフォーム
 | プラットフォーム | Exp | 備考 |
 | :-- | :-- | :-- |
 | macOS | \\$\<\$\<PLATFORM_ID:Darwin\>:\> | - |
@@ -15,6 +15,7 @@
 | Linux | \\$\<\$\<PLATFORM_ID:Linux\>:\> | - |
 | Android | \\$\<\$\<PLATFORM_ID:Android\>:\> | - |
 | Windows | \\$\<\$\<PLATFORM_ID:Windows\>:\> | - |
++ 主要のみ記載
 
 ## コンパイラ
 
@@ -29,6 +30,7 @@
 | ARMClang | \\$\<\$\<C_COMPILER_ID:ARMClang\>:\> | Arm Clang |
 | Intel | \\$\<\$\<C_COMPILER_ID:Intel\>:\> | - |
 | IntelLLVM | \\$\<\$\<C_COMPILER_ID:IntelLLVM\>:\> | - |
++ 主要のみ記載
 
 ### C++コンパイラ
 | コンパイラ | Exp | 備考 |
@@ -41,12 +43,14 @@
 | ARMClang | \\$\<\$\<CXX_COMPILER_ID:ARMClang\>:\> | Arm Clang | - |
 | Intel | \$\<\$\<CXX_COMPILER_ID:Intel\>:\> | - |
 | IntelLLVM | $<$<CXX_COMPILER_ID:IntelLLVM>:> | - |
++ 主要のみ記載
 
 ### Nvidiaコンパイラ
 | コンパイラ | Exp |
 | :-- | :-- |
 | Cuda | \\$\<\$\<CUDA_COMPILER_ID:NVIDIA\>:\> |
 | HPC | \\$\<\$\<CUDA_COMPILER_ID:NVHPC\>:\> |
++ 2つだけ
 
 ### Objective-Cコンパイラ
 | コンパイラ | Exp |
@@ -57,7 +61,7 @@
 | AppleClang | \\$\<\$\<OBJC_COMPILER_ID:AppleClang\>:\> | cmake_policy(SET CMP0025 NEW)が必要 |
 | ARMCC | \\$\<\$\<OBJC_COMPILER_ID:ARMCC\>:\> | Arm | - |
 | ARMClang | \\$\<\$\<OBJC_COMPILER_ID:ARMClang\>:\> | Arm Clang | - |
-+ 多分対応コンパイラはまだある.
++ 主要のみ記載
 
 ### Objective-Cコンパイラ
 | コンパイラ | Exp | 備考 |
@@ -68,7 +72,7 @@
 | AppleClang | \\$\<\$\<OBJCXX_COMPILER_ID:AppleClang\>:\> | cmake_policy(SET CMP0025 NEW)が必要 |
 | ARMCC | \\$\<\$\<OBJCXX_COMPILER_ID:ARMCC\>:\> | Arm | - |
 | ARMClang | \\$\<\$\<OBJCXX_COMPILER_ID:ARMClang\>:\> | Arm Clang | - |
-+ 多分対応コンパイラはまだある.
++ 主要のみ記載
 
 ## コンパイラバージョン
 | 言語 | Exp | 備考 |
@@ -91,11 +95,17 @@
 | :-- | :-- | :-- | 
 | - | \\$\<\$\<\$\<TARGET_POLICY:`policy`\>:\> | policy New : 1, other 0 |
 
-    # 言語
-    # $<$<COMPILE_LANGUAGE:`languages`>>:
+## 言語
+| 言語 | Exp | 備考 |
+| :-- | :-- | :-- | 
+| C | \\$\<\$\<\COMPILE_LANGUAGE:C\>:\> | - |
+| C/+/+ | \\$\<\$\<\COMPILE_LANGUAGE:CXX\>:\> | - |
+| Objective-C | \\$\<\$\<COMPILE_LANGUAGE:OBJC\>:\> | - |
+| Objective-C/+/+ | \\$<\$< COMPILE_LANGUAGE:OBJCXX\>:\> | - |
 
-    # 言語 & コンパイラ
-    # $<$<COMPILE_LANG_AND_ID:`language`,`compiler_ids`>:>
+## 言語\&コンパイラ
+\\$\<\$\<COMPILE_LANG_AND_ID:`language`,`compiler_ids`\>:\>  
+
 
     # コンパイルモード
     $<$<CONFIG:Release>:> 
