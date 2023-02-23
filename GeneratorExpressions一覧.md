@@ -41,8 +41,8 @@
 | AppleClang | \\$\<\$\<CXX_COMPILER_ID:AppleClang\>:\> | cmake_policy(SET CMP0025 NEW)が必要 |
 | ARMCC | \\$\<\$\<CXX_COMPILER_ID:ARMCC\>:\> | Arm | - |
 | ARMClang | \\$\<\$\<CXX_COMPILER_ID:ARMClang\>:\> | Arm Clang | - |
-| Intel | \$\<\$\<CXX_COMPILER_ID:Intel\>:\> | - |
-| IntelLLVM | $<$<CXX_COMPILER_ID:IntelLLVM>:> | - |
+| Intel | \\$\<\$\<CXX_COMPILER_ID:Intel\>:\> | - |
+| IntelLLVM | \\$\<\$\<CXX_COMPILER_ID:IntelLLVM\>:\> | - |
 + 主要のみ記載
 
 ### Nvidiaコンパイラ
