@@ -28,13 +28,13 @@
 ### C++コンパイラ
 | コンパイラ | Exp | 備考 |
 | :-- | :-- | :-- |
-| MSVC | $<$<CXX_COMPILER_ID:MSVC>:> | - |
-| GNU | $<$<CXX_COMPILER_ID:GNU>:> | - |
-| Clang | $<$<CXX_COMPILER_ID:Clang>:> | - |
-| AppleClang | $<$<CXX_COMPILER_ID:AppleClang>:> | cmake_policy(SET CMP0025 NEW)が必要 |
-| ARMCC | $<$<CXX_COMPILER_ID:ARMCC>:> | Arm | - |
-| ARMClang | $<$<C_COMPILER_ID:ARMClang>:> | Arm Clang | - |
-| Intel | $<$<CXX_COMPILER_ID:Intel>:> | - |
+| MSVC | \\$\<\$\<CXX_COMPILER_ID:MSVC\>:\> | - |
+| GNU | \\$\<\$\<CXX_COMPILER_ID:GNU\>:\> | - |
+| Clang | \\$<\$\<CXX_COMPILER_ID:Clang\>:\> | - |
+| AppleClang | \\$\<\$\<CXX_COMPILER_ID:AppleClang\>:\> | cmake_policy(SET CMP0025 NEW)が必要 |
+| ARMCC | \\$\<\$\<CXX_COMPILER_ID:ARMCC\>:\> | Arm | - |
+| ARMClang | \\$\<\$\<C_COMPILER_ID:ARMClang\>:\> | Arm Clang | - |
+| Intel | \$\<\$\<CXX_COMPILER_ID:Intel\>:\> | - |
 | IntelLLVM | $<$<CXX_COMPILER_ID:IntelLLVM>:> | - |
 
 ### Nvidiaコンパイラ
