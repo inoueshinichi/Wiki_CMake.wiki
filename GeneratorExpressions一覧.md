@@ -5,8 +5,8 @@
 ## プラットフォーム (主要)
 | プラットフォーム | Exp | 備考 |
 | :-- | :-- | :-- |
-| macOS | \$<\$<PLATFORM_ID:Darwin>:> | - |
-| iOS | $<$<PLATFORM_ID:iOS>:> | - |
+| macOS | \$\<\$\<PLATFORM_ID:Darwin\>:\> | - |
+| iOS | \$\<\$\<PLATFORM_ID:iOS\>:\> | - |
 | Linux | $<$<PLATFORM_ID:Linux>:> | - |
 | Android | $<$<PLATFORM_ID:Android>:> | - |
 | Windows | $<$<PLATFORM_ID:Windows>:> | - |
