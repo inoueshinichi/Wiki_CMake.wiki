@@ -5,25 +5,25 @@
 ## プラットフォーム (主要)
 | プラットフォーム | Exp | 備考 |
 | :-- | :-- | :-- |
-| macOS |^\$\<\$\<PLATFORM_ID:Darwin\>:\> | - |
-| iOS | \$\<\$\<PLATFORM_ID:iOS\>:\> | - |
-| Linux | \$\<\$\<PLATFORM_ID:Linux\>:\> | - |
-| Android | \$\<\$\<PLATFORM_ID:Android\>:\> | - |
-| Windows | \$\<\$\<PLATFORM_ID:Windows\>:\> | - |
+| macOS | \\$\<\$\<PLATFORM_ID:Darwin\>:\> | - |
+| iOS | \\$\<\$\<PLATFORM_ID:iOS\>:\> | - |
+| Linux | \\$\<\$\<PLATFORM_ID:Linux\>:\> | - |
+| Android | \\$\<\$\<PLATFORM_ID:Android\>:\> | - |
+| Windows | \\$\<\$\<PLATFORM_ID:Windows\>:\> | - |
 
 ## コンパイラ
 
 ### Cコンパイラ
 | コンパイラ | Exp | 備考 |
 | :-- | :-- | :-- |
-| MSVC | $<$<C_COMPILER_ID:MSVC>:> | - |
-| GNU | $<$<C_COMPILER_ID:GNU>:> | - |
-| Clang | $<$<C_COMPILER_ID:Clang>:> | - |
-| AppleClang | $<$<C_COMPILER_ID:AppleClang>:> | cmake_policy(SET CMP0025 NEW)が必要 |
-| ARMCC | $<$<C_COMPILER_ID:ARMCC>:> | Arm |
-| ARMClang | $<$<C_COMPILER_ID:ARMClang>:> | Arm Clang |
-| Intel | $<$<C_COMPILER_ID:Intel>:> | - |
-| IntelLLVM | $<$<C_COMPILER_ID:IntelLLVM>:> | - |
+| MSVC | \\$\<\$\<C_COMPILER_ID:MSVC\>:\> | - |
+| GNU | \\$\<\$\<C_COMPILER_ID:GNU\>:\> | - |
+| Clang | \\$\<\$\<C_COMPILER_ID:Clang\>:\> | - |
+| AppleClang | \\$\<\$\<C_COMPILER_ID:AppleClang\>:\> | cmake_policy(SET CMP0025 NEW)が必要 |
+| ARMCC | \\$\<\$\<C_COMPILER_ID:ARMCC\>:\> | Arm |
+| ARMClang | \\$\<\$\<C_COMPILER_ID:ARMClang\>:\> | Arm Clang |
+| Intel | \\$\<\$\<C_COMPILER_ID:Intel\>:\> | - |
+| IntelLLVM | \\$\<\$\<C_COMPILER_ID:IntelLLVM\>:\> | - |
 
 ### C++コンパイラ
 | コンパイラ | Exp | 備考 |
