@@ -1,9 +1,11 @@
 ### 参考
 CMake  
-+ https://cmake.org/cmake/help/latest/variable/CMAKE_LANG_COMPILER_ID.html#variable:CMAKE_%3CLANG%3E_COMPILER_ID
-+ https://cmake.org/cmake/help/latest/variable/CMAKE_SYSTEM_NAME.html#variable:CMAKE_SYSTEM_NAME
-+ https://cmake.org/cmake/help/latest/variable/CMAKE_CUDA_HOST_COMPILER.html
-+ https://cmake.org/cmake/help/latest/prop_tgt/MSVC_RUNTIME_LIBRARY.html
+| 概要 | URL |
+| :-- | :-- |
+| コンパイラID一覧 | https://cmake.org/cmake/help/latest/variable/CMAKE_LANG_COMPILER_ID.html#variable:CMAKE_%3CLANG%3E_COMPILER_ID |
+| プラットフォーム名の取得 | https://cmake.org/cmake/help/latest/variable/CMAKE_SYSTEM_NAME.html#variable:CMAKE_SYSTEM_NAME |
+| Cudaコンパイラ | https://cmake.org/cmake/help/latest/variable/CMAKE_CUDA_HOST_COMPILER.html |
+| MSVC Runtime | https://cmake.org/cmake/help/latest/prop_tgt/MSVC_RUNTIME_LIBRARY.html |
 
 ## ターゲットへの情報付与関数
 | 情報名 | 記述例 | 備考 | 例 |
