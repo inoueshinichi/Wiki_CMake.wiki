@@ -1,4 +1,24 @@
-### Windows
-環境変数`PROCESSOR_ARCHITECTURE`を参照する.  
-変なCPU使ってない限り`x86_64`, `x64` or `amd64`  
+### 参考
++ https://onoredekaiketsu.com/x86-64-x64-amd64-what-is-the-difference-between-these/
+
+### アーキテクチャ
+| アーキテクチャ名 | 内容 |
+| :-- | :-- |
+| `x86_64` | 32bit環境と64bit環境の混在. 現在は, `Intel64`と`AMD64`を含めた総称. |
+| `x64` | 64bit環境. 現在は, `Intel64`と`AMD64`を含めた総称. |
+| `Intel64` | インテルの64bit環境 |
+| `AMD64` | AMDの64bit環境 |
+| `AArch64` or `ARM64` | ARMの64bit(+32bit)環境, AppleSiliconは`ARM64` |
+
+### Windowsでの確認方法
+環境変数`PROCESSOR_ARCHITECTURE`を参照する.
+
+### Unix(GNU,Linux,Cygwin,Android)
+`uname -m`
+
+### Unix(OpenBSD or other)
+`uname -p` or `uname -m`
+
+### macOS
+`uname -m`
 
