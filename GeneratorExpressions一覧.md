@@ -2,13 +2,8 @@
 CMake  
 + https://cmake.org/cmake/help/latest/variable/CMAKE_LANG_COMPILER_ID.html#variable:CMAKE_%3CLANG%3E_COMPILER_ID
 + https://cmake.org/cmake/help/latest/variable/CMAKE_SYSTEM_NAME.html#variable:CMAKE_SYSTEM_NAME
-+ https://cmake.org/cmake/help/latest/manual/cmake-generator-expressions.7.html?highlight=architecture+id#platform
-+ https://cmake.org/cmake/help/latest/manual/cmake-toolchains.7.html#cross-compiling-toolchain
 + https://cmake.org/cmake/help/latest/variable/CMAKE_CUDA_HOST_COMPILER.html
 + https://cmake.org/cmake/help/latest/prop_tgt/MSVC_RUNTIME_LIBRARY.html
-
-Qiita  
-+ https://qiita.com/shohirose/items/637f4b712893764a7ec1 
 
 ## ターゲットへの情報付与関数
 | 情報名 | 記述例 | 備考 | 例 |
