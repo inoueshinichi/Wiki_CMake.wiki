@@ -11,12 +11,12 @@ Qiita
 + https://qiita.com/shohirose/items/637f4b712893764a7ec1 
 
 ## ターゲットへの情報付与関数
-| 情報名 | 記述例 | 備考 |
-| :-- | :-- | :-- |
-| definitions | target_compile_definitions(`${BUILD_TARGET}` [PUBLIC \| PRIVATE ] [直指定 or Exp ]...) | 定義済みマクロ _DEBUG, WIN32, _WINDOWS , NDEBUG|
-| features | target_compile_features(`${BUILD_TARGET}` [PUBLIC \| PRIVATE ] [直指定 or Exp ]...) | 言語バージョン等 cxx_std_17 |
-| options | target_compile_options(`${BUILD_TARGET}` [PUBLIC \| PRIVATE ] [直指定 or Exp ]...) | 警告レベル等 /W4, -Wall, /GR, /EHsc, /Ob2, /O2, /MD|
-| properties | target_compile_properties(`${BUILD_TARGET}` [PUBLIC \| PRIVATE ] [直指定 or Exp ]...) | コンパイル時デバックファイル出力指定等 |
+| 情報名 | 記述例 | 備考 | 例 |
+| :-- | :-- | :-- | :-- |
+| definitions | target_compile_definitions(`${BUILD_TARGET}` [PUBLIC \| PRIVATE ] [直指定 or Exp ]...) | 定義済みマクロ | _DEBUG, WIN32, _WINDOWS , NDEBUG |
+| features | target_compile_features(`${BUILD_TARGET}` [PUBLIC \| PRIVATE ] [直指定 or Exp ]...) | 言語バージョン等 | cxx_std_17 |
+| options | target_compile_options(`${BUILD_TARGET}` [PUBLIC \| PRIVATE ] [直指定 or Exp ]...) | 警告レベル等 | /W4, -Wall, /GR, /EHsc, /Ob2, /O2, /MD, /openmp |
+| properties | target_compile_properties(`${BUILD_TARGET}` PROPERTIES [直指定 or Exp ]...) | コンパイル時デバックファイル出力指定等 | COMPILE_PDB_NAME |
 
 
 
