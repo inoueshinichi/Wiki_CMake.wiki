@@ -10,6 +10,12 @@ CMake
 Qiita  
 + https://qiita.com/shohirose/items/637f4b712893764a7ec1 
 
+## ターゲットへの情報付与関数
+| 情報名 | 記述例 | 備考 |
+| :-- | :-- | :-- |
+| 定義済みマクロ | target_compile_definitions(`${BUILD_TARGET}` [PUBLIC \| PRIVATE ] [直指定 or Exp ] | - |
+
+
 ## プラットフォーム
 | プラットフォーム | Exp | 備考 |
 | :-- | :-- | :-- |
