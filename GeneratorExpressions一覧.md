@@ -5,7 +5,7 @@ CMake
 + https://cmake.org/cmake/help/latest/manual/cmake-generator-expressions.7.html?highlight=architecture+id#platform
 + https://cmake.org/cmake/help/latest/manual/cmake-toolchains.7.html#cross-compiling-toolchain
 + https://cmake.org/cmake/help/latest/variable/CMAKE_CUDA_HOST_COMPILER.html
-+ 
++ https://cmake.org/cmake/help/latest/prop_tgt/MSVC_RUNTIME_LIBRARY.html
 
 Qiita  
 + https://qiita.com/shohirose/items/637f4b712893764a7ec1 
@@ -16,7 +16,7 @@ Qiita
 | definitions | target_compile_definitions(`${BUILD_TARGET}` [PUBLIC \| PRIVATE ] [直指定 or Exp ]...) | 定義済みマクロ | _DEBUG, WIN32, _WINDOWS , NDEBUG |
 | features | target_compile_features(`${BUILD_TARGET}` [PUBLIC \| PRIVATE ] [直指定 or Exp ]...) | 言語バージョン等 | cxx_std_17 |
 | options | target_compile_options(`${BUILD_TARGET}` [PUBLIC \| PRIVATE ] [直指定 or Exp ]...) | 警告レベル等 | /W4, -Wall, /GR, /EHsc, /Ob2, /O2, /MD, /openmp |
-| properties | target_compile_properties(TARGET `${BUILD_TARGET}` PROPERTIES `Property Name` [直指定 or Exp ]...) | コンパイル時デバックファイル出力指定等 | COMPILE_PDB_NAME |
+| properties | target_compile_properties(TARGET `${BUILD_TARGET}` PROPERTIES `Property Name` [直指定 or Exp ]...) | コンパイル時デバックファイル出力指定等 | COMPILE_PDB_NAME, MSVC_RUNTIME_LIBRARY |
 + target_compile_propertiesだけ記述が違う.
 + `Property Name`は特徴づけるプロパティ名. CMAKEのコンパイラ毎などで定義されているものを選ぶ.
 
