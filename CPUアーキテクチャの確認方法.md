@@ -6,8 +6,8 @@
 | :-- | :-- |
 | `x86_64` | 32bit環境と64bit環境の混在. 現在は, `Intel64`と`AMD64`を含めた総称. |
 | `x64` | 64bit環境. 現在は, `Intel64`と`AMD64`を含めた総称. |
-| `Intel64` | インテルの64bit環境 |
-| `AMD64` | AMDの64bit環境 |
+| `Intel64` | インテルの64bit環境. 我らの長年のお供. |
+| `AMD64` | AMDの64bit環境. ゲーミング環境に強い. |
 | `AArch64` or `ARM64` | ARMの64bit(+32bit)環境, モバイル端末の主役. デスクトップ環境のAppleSiliconは`ARM64` |
 
 ### Windowsでの確認方法
