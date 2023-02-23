@@ -13,7 +13,11 @@ Qiita
 ## ターゲットへの情報付与関数
 | 情報名 | 記述例 | 備考 |
 | :-- | :-- | :-- |
-| 定義済みマクロ | target_compile_definitions(`${BUILD_TARGET}` [PUBLIC \| PRIVATE ] [直指定 or Exp ] | - |
+| definitions | target_compile_definitions(`${BUILD_TARGET}` [PUBLIC \| PRIVATE ] [直指定 or Exp ]...) | 定義済みマクロ |
+| features | target_compile_features(`${BUILD_TARGET}` [PUBLIC \| PRIVATE ] [直指定 or Exp ]...) | 言語バージョン等 |
+| options | target_compile_options(`${BUILD_TARGET}` [PUBLIC \| PRIVATE ] [直指定 or Exp ]...) | 警告レベル等 |
+| properties | target_compile_properties(`${BUILD_TARGET}` [PUBLIC \| PRIVATE ] [直指定 or Exp ]...) | コンパイル時デバックファイル出力指定等 |
+
 
 
 ## プラットフォーム
