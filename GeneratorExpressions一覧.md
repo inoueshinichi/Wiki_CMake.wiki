@@ -33,21 +33,25 @@
 | Clang | \\$<\$\<CXX_COMPILER_ID:Clang\>:\> | - |
 | AppleClang | \\$\<\$\<CXX_COMPILER_ID:AppleClang\>:\> | cmake_policy(SET CMP0025 NEW)が必要 |
 | ARMCC | \\$\<\$\<CXX_COMPILER_ID:ARMCC\>:\> | Arm | - |
-| ARMClang | \\$\<\$\<C_COMPILER_ID:ARMClang\>:\> | Arm Clang | - |
+| ARMClang | \\$\<\$\<CXX_COMPILER_ID:ARMClang\>:\> | Arm Clang | - |
 | Intel | \$\<\$\<CXX_COMPILER_ID:Intel\>:\> | - |
 | IntelLLVM | $<$<CXX_COMPILER_ID:IntelLLVM>:> | - |
 
 ### Nvidiaコンパイラ
 | コンパイラ | Exp |
 | :-- | :-- |
-| Cuda | $<$<CUDA_COMPILER_ID:NVIDIA>:> |
-| HPC | $<$<CUDA_COMPILER_ID:NVHPC>:> |
+| Cuda | \\$\<\$\<CUDA_COMPILER_ID:NVIDIA\>:\> |
+| HPC | \\$\<\$\<CUDA_COMPILER_ID:NVHPC\>:\> |
 
 ### Objective-Cコンパイラ
 | コンパイラ | Exp |
 | :-- | :-- |
-    # コンパイラ Objective-C
-    # $<$<OBJC_COMPILER_ID:`something-compiler`>:>
+| MSVC | \\$\<\$\<OBJC_COMPILER_ID:MSVC\>:\>
+| GNU | \\$\<\$\<OBJC_COMPILER_ID:GNU\>:\>
+| Clang | \\$\<\$\<OBJC_COMPILER_ID: Clang\>:\>
+| AppleClang | \\$\<\$\<OBJC_COMPILER_ID:AppleClang\>:\> | cmake_policy(SET CMP0025 NEW)が必要 |
+| ARMCC | \\$\<\$\<OBJC_COMPILER_ID:ARMCC\>:\> | Arm | - |
+| ARMClang | \\$\<\$\<OBJC_COMPILER_ID:ARMClang\>:\> | Arm Clang | - |
 
     # コンパイラ Objective-C++
     # $<$<OBJCXX_COMPILER_ID:`something-compiler`>:>
