@@ -106,9 +106,12 @@
 ## 言語\&コンパイラ
 \\$\<\$\<COMPILE_LANG_AND_ID:`language`,`compiler_ids`\>:\>  
 
+## コンパイルモード
+| モード | Exp | 備考 |
+| :-- | :-- | :-- | 
+| Release | \\$\<\$\<CONFIG:Release\>:\> | - |
+| Debug | \\$\<\$<CONFIG:Debug\>:\> | - |
+| MinSizeRel | \\$<\$\<CONFIG:MinSizeRel\>:\> | - |
+| RelWithDebgInfo | \\$\<\$\<CONFIG:RelWithDebgInfo\>:\> | - |
 
-    # コンパイルモード
-    $<$<CONFIG:Release>:> 
-    $<$<CONFIG:Debug>:>
-    $<$<CONFIG:MinSizeRel>:>
-    $<$<CONFIG:RelWithDebgInfo>:> 
+
