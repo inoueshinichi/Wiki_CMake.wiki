@@ -32,3 +32,14 @@ $<ANGEL-L> # <
 $<COMMA> # ,
 $<SEMICOLON> # ;
 ```
+
+### ある状況のみ出力
+```
+$<BUILD_INTERFACE:<content>> # ビルド時のみ, <content>が出力される.
+$<INSTALL_INTERFACE:<content>> # インストール時のみ, <content>が出力される.
+```
+
+### ターゲット設定
+```
+$<TARGET_NAME:<target>> # <target>をターゲット名と見なす.
+```
