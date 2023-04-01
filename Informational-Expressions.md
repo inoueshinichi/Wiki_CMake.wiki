@@ -30,4 +30,8 @@ $<TARGET_LINKER_DIR:<target>> # staticライブラリが存在するディレク
 $<TARGET_SONAME_FILE:<target>> # sharedライブラリの絶対パス
 $<TARGET_SONAME_NAME:<target>> # sharedライブラリのファイル名
 $<TARGET_SONAME_DIR:<target>> # sharedライブラリが存在するディレクトリパス
-```
+``
+
+### プロパティ情報
++ `$<TARGET_PROPERTY:[<target>,]<property-name>>`
++ 指定ターゲットのプロパティを取得. ターゲットを省くとGeneratorExpressionsを指定したターゲットになる.
