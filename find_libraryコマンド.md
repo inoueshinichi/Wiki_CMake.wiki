@@ -41,15 +41,15 @@ find_library(
 
 | Option | Contents |
 | :-- | :-- |
-| NO_CACHE | キャッシングをOFF. 通常は, キャッシングされる. |
+| NO_CACHE | CMake>=3.21. キャッシングをOFF, つまり, 検索結果を通常の変数に格納する. 通常は, キャッシングされる. すでに, 変数に値が格納されている場合は, 検索が発生しない. デバックのみで, NO_CACHEにすべき. 計算コストが高くつく. |
 | NAMES | 特定のライブラリ名を指定する. バージョンサフィックスを除く. |
 | HINTS | CMakeが検索するデフォルトパスに追加して, 検索パスを指定する. `ENV var`サブオプションは, システムの環境変数からパスを読み込む. CMake>=3.24のWindowsでは, dedicated syntaxを使うことで, ディレクトリの一部として, **レジストリクエリ**を含む可能性がある. |
 | PATHS | HINTSと同じ. |
 | REGISTRY_VIEW | CMake>=3.24. クエリされるレジストリを指定する. (Windowsのみ有効) 指定しない場合かつCMP0134ポリシーをNEWにしている場合, **TARGET**ビューが使用される. |
-| PATH_SUFFIXES |  |
-| VALIDATOR | |
-| DOC | |
-| REQUIRED | |
+| PATH_SUFFIXES | 指定したディレクトリに追加でサブディレクトリを検索するように指定する. |
+| VALIDATOR | CMake>=3.25. function()で検証用のコールバック関数を指定する. 2つの引数がfunction()に渡される. 1. result変数の名前`<VAR>`. 候補アイテムの絶対パス. 呼び出しスコープで, result変数をfalseに設定しない限り, アイテムは要求され, 検索は終わる... 検証コールバック関数に入ったとき, result変数はtrueを保持する. |
+| DOC | <VAR>キャッシュエントリーに関するドキュメント記述文. |
+| REQUIRED |  |
 | NO_DEFAULT_PATH | |
 | NO_PACKAGE_ROOT_PATH | |
 | NO_CMAKE_PATH | |
