@@ -49,7 +49,7 @@ find_library(
 | PATH_SUFFIXES | 指定したディレクトリに追加でサブディレクトリを検索するように指定する. |
 | VALIDATOR | CMake>=3.25. function()で検証用のコールバック関数を指定する. 2つの引数がfunction()に渡される. 1. result変数の名前`<VAR>`. 候補アイテムの絶対パス. 呼び出しスコープで, result変数をfalseに設定しない限り, アイテムは要求され, 検索は終わる... 検証コールバック関数に入ったとき, result変数はtrueを保持する. |
 | DOC | <VAR>キャッシュエントリーに関するドキュメント記述文. |
-| REQUIRED |  |
+| REQUIRED | CMake>=3.18. もし検索に失敗したら, メッセージと共にCMakeを止める. |
 | NO_DEFAULT_PATH | |
 | NO_PACKAGE_ROOT_PATH | |
 | NO_CMAKE_PATH | |
